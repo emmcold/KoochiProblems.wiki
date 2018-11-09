@@ -1,0 +1,1 @@
+SOLID: https://medium.com/mindorks/solid-principles-explained-with-examples-79d1ce114ace
